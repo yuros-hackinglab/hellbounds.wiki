@@ -1,4 +1,4 @@
-# Navigasi
+# Navigation
 
 - [Home](/)
 - [Guide](/guide/start)
