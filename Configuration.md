@@ -58,18 +58,18 @@ audio_output {
 Depending on your distribution and setup type (System-wide vs User-mode), the configuration file `mpd.conf` is typically located at:
 
 ```
-mkdir /home/nama_user/music
+mkdir /home/[user]/music
 ```
 
 ```
-mkdir -p  /home/nama_user/.mpd/playlists
+mkdir -p  /home/[user]/.mpd/playlists
 ```
 
 ```
-touch /home/nama_user/.mpd/{mpd.db,mpd.log,mpd.pid,mpdstate}
+touch /home/[user]/.mpd/{mpd.db,mpd.log,mpd.pid,mpdstate}
 
 ```
-> change the nama_user with your user in your pc
+> change the [user] with your user in your pc
 
 ---
 
@@ -77,18 +77,18 @@ touch /home/nama_user/.mpd/{mpd.db,mpd.log,mpd.pid,mpdstate}
 Edit your `mpd.conf` to define where your music lives and how clients connect.
 
 ```
-nvim /home/nama_user/.mpd/mpd.conf
+nvim /home/[user]/.mpd/mpd.conf
 ```
 
 #### Music and Database
 Specify the directories for your media library and metadata:
 ```
-music_directory	  "/home/name_user/music"
-playlist_directory "/home/name_user/.mpd/playlists"   # Cannot use ~/
-db_file            "/home/name_user/.mpd/mpd.db"
-log_file           "/home/name_user/.mpd/mpd.log"
-pid_file           "/home/name_user/.mpd/mpd.pid"
-state_file         "/home/name_user/.mpd/mpdstate"
+music_directory	  "/home/[user]/music"
+playlist_directory "/home/[user]/.mpd/playlists"   # Cannot use ~/
+db_file            "/home/[user]/.mpd/mpd.db"
+log_file           "/home/[user]/.mpd/mpd.log"
+pid_file           "/home/[user]/.mpd/mpd.pid"
+state_file         "/home/[user]/.mpd/mpdstate"
 bind_to_address    "any"
 port               "6600"
 
@@ -96,5 +96,5 @@ audio_output {
         type            "pipewire"
         name            "PipeWire Sound Server"
 }
-
-> change the nama_user with your user in your pc
+```
+> change the [user] with your user in your pc
