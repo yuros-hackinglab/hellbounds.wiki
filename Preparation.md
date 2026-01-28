@@ -13,3 +13,7 @@ Welcome to the documentation for our universal MPD server project. This design a
 ```
 apt update && apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
 ```
+### Ubuntu
+```
+apt update && apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
+```
