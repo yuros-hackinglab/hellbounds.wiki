@@ -13,7 +13,7 @@ Most modern distros use Systemd. You can run MPD in two modes: **User Mode** (re
 
 ### 1. User Mode (Recommended)
 This runs MPD under your user account. It starts when you log in and has direct access to your home directory audio.
-```bash
+
 #### Enable the service to start at login
 ```
 systemctl --user enable mpd
