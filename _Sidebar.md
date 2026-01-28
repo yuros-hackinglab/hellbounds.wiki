@@ -3,7 +3,7 @@
 - [Home](https://github.com/yuros-hackinglab/hellbounds/wiki)
 - [Guide](/guide/start)
 - **Documentation**
-  - [Installation](/docs/install)
+  - [Preparation](https://github.com/yuros-hackinglab/hellbounds/wiki/preparation)
   - [Configuration](https://github.com/yuros-hackinglab/hellbounds/wiki/Configuration)
   - [Featured](/docs/features)
 - **API**
