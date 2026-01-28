@@ -1,0 +1,52 @@
+## MPD & MPC Configuration Guide
+
+This page details the configuration required to link the **Music Player Daemon (MPD)** server with **MPC** clients across different Linux environments.
+
+---
+
+## Debian
+
+### Configuration File Locations
+Depending on your distribution and setup type (System-wide vs User-mode), the configuration file `mpd.conf` is typically located at:
+
+```
+mkdir /home/[user]/music
+```
+
+```
+mkdir /home/[user]/.config/mpd/playlists
+```
+
+```
+mkdir /home/[user]/.config/mpd/logs
+```
+> change the [user] with your user in your pc
+
+---
+
+### Core Server Settings
+Edit your `mpd.conf` to define where your music lives and how clients connect.
+
+```
+nvim /home/[user]/mpd/mpd.conf
+```
+
+#### Music and Database
+Specify the directories for your media library and metadata:
+```
+music_directory "/home/nama_user/music"
+playlist_directory "/home/[user]/.config/mpd/playlists"
+db_file            "/home/[user]/.config/mpd/database"
+log_file           "/home/[user]/.config/mpd/log"
+pid_file           "/home/[user]/.config/mpd/pid"
+state_file         "/home/[user]/.config/mpd/state"
+sticker_file       "/home/[user]/.config/mpd/sticker.sql"
+bind_to_address    "any"
+port               "6600"
+
+audio_output {
+        type            "pipewire"
+        name            "PipeWire Sound Server"
+}
+```
+> change the [user] with your user in your pc
