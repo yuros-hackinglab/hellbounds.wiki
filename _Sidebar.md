@@ -1,6 +1,6 @@
 # Navigation
 
-- [Home](/)
+- [Home](https://github.com/yuros-hackinglab/hellbounds/wiki)
 - [Guide](/guide/start)
 - **Documentation**
   - [Installation](/docs/install)
