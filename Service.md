@@ -40,6 +40,43 @@ Runs as a global system service, usually under the `mpd` user.
 sudo systemctl enable --now mpd
 ```
 
+## Alpine
+
+### OpenRC Distribution
+*Applicable to: Alpine Linux*
+
+Alpine Linux uses OpenRC. Services are managed using the rc-service and rc-update commands.
+
+### 1. User Mode (Recommended)
+This runs MPD under your user account. It starts when you log in and has direct access to your home directory audio.
+
+#### Enable the service to start at login
+```
+rc-update --user add mpd default
+```
+
+#### Start the service immediately
+```
+rc-service --user mpd start
+```
+
+#### Check status
+```
+rc-service --user mpd status
+```
+
+### 2. System Mode
+
+#### Enable global
+```
+sudo rc-update add mpd default
+```
+
+#### Start global
+```
+sudo rc-service mpd start
+```
+
 ## Debian
 
 ### Systemd Distributions
