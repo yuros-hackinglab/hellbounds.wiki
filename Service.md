@@ -4,7 +4,7 @@ This page explains how to enable, start, and manage the **MPD service** across d
 
 ---
 
-## Debian
+## Arch
 
 ### Systemd Distributions
 *Applicable to: Arch, Fedora, Debian, Ubuntu, AlmaLinux*
@@ -40,11 +40,41 @@ Runs as a global system service, usually under the `mpd` user.
 sudo systemctl enable --now mpd
 ```
 
-## Service Management Guide
+## Debian
 
-This page explains how to enable, start, and manage the **MPD service** across different Linux distributions. This project supports both **Systemd** (Arch, Fedora, Debian, Ubuntu, Alma) and **OpenRC** (Alpine).
+### Systemd Distributions
+*Applicable to: Arch, Fedora, Debian, Ubuntu, AlmaLinux*
 
----
+Most modern distros use Systemd. You can run MPD in two modes: **User Mode** (recommended for desktop) or **System Mode** (recommended for headless servers).
+
+### 1. User Mode (Recommended)
+This runs MPD under your user account. It starts when you log in and has direct access to your home directory audio.
+
+#### Enable the service to start at login
+```
+systemctl --user enable mpd
+```
+
+#### Start the service immediately
+```
+systemctl --user start mpd
+```
+
+#### Check status
+```
+systemctl --user status mpd
+```
+
+#### Enable the service sound
+```
+systemctl --user --now enable pipewire pipewire-pulse wireplumber
+```
+
+### 2. System Mode
+Runs as a global system service, usually under the `mpd` user.
+```
+sudo systemctl enable --now mpd
+```
 
 ## Ubuntu
 
