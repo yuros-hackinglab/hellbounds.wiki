@@ -13,6 +13,11 @@ Welcome to the documentation for our universal MPD server project. This design a
 sudo pacman -Syu  mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
 ```
 
+### Alpine
+```
+sudo apk add mpd pulseaudio pulseaudio-utils alsa-plugins-pulse
+```
+
 ### Debian
 ```
 apt update && apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
