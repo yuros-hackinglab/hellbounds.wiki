@@ -34,7 +34,7 @@ nvim /home/[user]/.config/mpd/mpd.conf
 #### Music and Database
 Specify the directories for your media library and metadata:
 ```
-music_directory "/home/nama_user/music"
+music_directory "/home/[user]/music"
 playlist_directory "/home/[user]/.config/mpd/playlists"
 db_file            "/home/[user]/.config/mpd/database"
 log_file           "/home/[user]/.config/mpd/log"
@@ -81,7 +81,7 @@ nvim /home/[user]/mpd/mpd.conf
 #### Music and Database
 Specify the directories for your media library and metadata:
 ```
-music_directory "/home/nama_user/music"
+music_directory "/home/[user]/music"
 playlist_directory "/home/[user]/.config/mpd/playlists"
 db_file            "/home/[user]/.config/mpd/database"
 log_file           "/home/[user]/.config/mpd/log"
