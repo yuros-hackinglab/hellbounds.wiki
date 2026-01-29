@@ -8,11 +8,16 @@ Welcome to the documentation for our universal MPD server project. This design a
 
 ## Installation
 
-### Debian
+### Arch
+```
+sudo pacman -Syu  mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
+```
 
+### Debian
 ```
 apt update && apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
 ```
+
 ### Ubuntu
 ```
 apt update && apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
