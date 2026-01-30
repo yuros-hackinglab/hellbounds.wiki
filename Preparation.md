@@ -27,3 +27,24 @@ apt update && apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jac
 ```
 apt update && apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
 ```
+### Alma
+
+```
+sudo dnf  update &&  sudo dnf  install epel-release
+```
+```
+sudo dnf install distribution-gpg-keys
+```
+```
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-free-el-$(rpm -E %rhel)
+```
+```
+gpg --show-keys --with-fingerprint /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-free-el-$(rpm -E %rhel)
+```
+```
+sudo dnf --setopt=localpkg_gpgcheck=1 install  https://mirrors.rpmfusion.org/free/el/rpmfusion-free-release-$(rpm -E %rhel).noarch.rpm
+```
+
+```
+sudo dnf update && sudo dnf  install mpd pipewire pipewire-alsa pipewire-pulseaudio wireplumber
+```
