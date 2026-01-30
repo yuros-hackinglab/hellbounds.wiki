@@ -204,3 +204,54 @@ audio_output {
 }
 ```
 > change the [user] with your user in your pc
+---
+## Alma
+
+### Configuration File Locations
+Depending on your distribution and setup type (System-wide vs User-mode), the configuration file `mpd.conf` is typically located at:
+
+```
+mkdir /home/[user]/music
+```
+
+```
+mkdir /home/[user]/music
+```
+
+```
+mkdir -p  /home/[user]/.mpd/playlists
+```
+```
+touch /home/[user]/.mpd/{mpd.db,mpd.log,mpd.pid,mpdstate}
+```
+
+> change the [user] with your user in your pc
+
+---
+
+### Core Server Settings
+Edit your `mpd.conf` to define where your music lives and how clients connect.
+
+```
+nvim /home/[user]/.mpd/mpd.conf
+```
+
+#### Music and Database
+Specify the directories for your media library and metadata:
+```
+music_directory	  "/home/[user]/music"
+playlist_directory "/home/[user]/.mpd/playlists"   # Cannot use ~/
+db_file            "/home/[user]/.mpd/mpd.db"
+log_file           "/home/[user]/.mpd/mpd.log"
+pid_file           "/home/[user]/.mpd/mpd.pid"
+state_file         "/home/[user]/.mpd/mpdstate"
+bind_to_address    "any"
+port               "6600"
+
+audio_output {
+        type            "pipewire"
+        name            "PipeWire Sound Server"
+}
+
+```
+> change the [user] with your user in your pc
