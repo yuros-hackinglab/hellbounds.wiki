@@ -148,3 +148,39 @@ Runs as a global system service, usually under the `mpd` user.
 ```
 sudo systemctl enable --now mpd
 ```
+---
+## Alma
+
+### Systemd Distributions
+*Applicable to: Arch, Fedora, Debian, Ubuntu, AlmaLinux*
+
+Most modern distros use Systemd. You can run MPD in two modes: **User Mode** (recommended for desktop) or **System Mode** (recommended for headless servers).
+
+### 1. User Mode (Recommended)
+This runs MPD under your user account. It starts when you log in and has direct access to your home directory audio.
+
+#### Disable the service to start at login
+```
+sudo systemctl disable  mpd.socket
+```
+
+#### Enable the service immediately
+```
+systemctl enable --user mpd.socket
+```
+
+#### Start the service immediately
+```
+systemctl start --user mpd.socket
+```
+
+#### Enable the service sound
+```
+systemctl --user --now enable pipewire wireplumber
+```
+
+### 2. System Mode
+Runs as a global system service, usually under the `mpd` user.
+```
+sudo systemctl enable --now mpd
+```
