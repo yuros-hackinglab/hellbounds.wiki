@@ -34,12 +34,6 @@ systemctl --user status mpd
 systemctl --user --now enable pipewire pipewire-pulse wireplumber
 ```
 
-### 2. System Mode
-Runs as a global system service, usually under the `mpd` user.
-```
-sudo systemctl enable --now mpd
-```
-
 ## Alpine
 
 ### OpenRC Distribution
@@ -107,12 +101,6 @@ systemctl --user status mpd
 systemctl --user --now enable pipewire pipewire-pulse wireplumber
 ```
 
-### 2. System Mode
-Runs as a global system service, usually under the `mpd` user.
-```
-sudo systemctl enable --now mpd
-```
-
 ## Ubuntu
 
 ### Systemd Distributions
@@ -141,12 +129,6 @@ systemctl start --user mpd.socket
 #### Enable the service sound
 ```
 systemctl --user --now enable pipewire pipewire-pulse wireplumber
-```
-
-### 2. System Mode
-Runs as a global system service, usually under the `mpd` user.
-```
-sudo systemctl enable --now mpd
 ```
 ---
 ## Alma
@@ -177,10 +159,4 @@ systemctl start --user mpd.socket
 #### Enable the service sound
 ```
 systemctl --user --now enable pipewire wireplumber
-```
-
-### 2. System Mode
-Runs as a global system service, usually under the `mpd` user.
-```
-sudo systemctl enable --now mpd
 ```
