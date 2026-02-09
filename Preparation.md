@@ -6,6 +6,22 @@ Welcome to the documentation for our universal MPD server project. This design a
 - **Client-Server Separation**: Host your music on one machine and control it from any client.
 - **Low Footprint**: Optimized for both high-end servers and minimal environments like Alpine.
 
+## Pra-Installation
+
+### Alma
+
+```
+sudo dnf config-manager --set-enabled crd
+```
+
+```
+sudo dnf upgrade almalinux-release
+```
+
+```
+sudo dnf clean all
+```
+
 ## Installation
 
 ### Arch
@@ -20,7 +36,7 @@ sudo apk add mpd pulseaudio pulseaudio-utils alsa-plugins-pulse
 
 ### Debian
 ```
-apt update && apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
+sudo apt update && sudo apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
 ```
 
 ### Ubuntu
