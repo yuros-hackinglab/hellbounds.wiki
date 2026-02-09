@@ -46,17 +46,17 @@ This runs MPD under your user account. It starts when you log in and has direct 
 
 #### Enable the service to start at login
 ```
-rc-update --user add mpd default
+sudo rc-update add mpd default
 ```
 
 #### Start the service immediately
 ```
-rc-service --user mpd start
+sudo rc-service mpd start
 ```
 
 #### Check status
 ```
-rc-service --user mpd status
+sudo rc-service mpd status
 ```
 
 ### 2. System Mode
@@ -118,17 +118,17 @@ sudo systemctl disable  mpd.socket
 
 #### Enable the service immediately
 ```
-systemctl enable --user mpd.socket
+sudo systemctl enable --user mpd.socket
 ```
 
 #### Start the service immediately
 ```
-systemctl start --user mpd.socket
+sudo systemctl start --user mpd.socket
 ```
 
 #### Enable the service sound
 ```
-systemctl --user --now enable pipewire pipewire-pulse wireplumber
+sudo systemctl --user --now enable pipewire pipewire-pulse wireplumber
 ```
 ---
 ## Alma
