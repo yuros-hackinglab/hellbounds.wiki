@@ -31,7 +31,7 @@ sudo pacman -Syu  mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wirepl
 
 ### Alpine
 ```
-sudo apk add mpd pulseaudio pulseaudio-utils alsa-plugins-pulse
+sudo apk add mpd pulseaudio pulseaudio-utils alsa-plugins-pulse neovim
 ```
 
 ### Debian
