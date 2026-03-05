@@ -1,10 +1,10 @@
 # Navigation
 
 - [Home](https://github.com/yuros-hackinglab/hellbounds/wiki)
-- [Guide](/guide/start)
 - **Documentation**
-  - [Preparation](https://github.com/yuros-hackinglab/hellbounds/wiki/preparation)
-  - [Configuration](https://github.com/yuros-hackinglab/hellbounds/wiki/Configuration)
-  - [Services](https://github.com/yuros-hackinglab/hellbounds/wiki/Service)
-  - [Services](https://github.com/yuros-hackinglab/hellbounds/wiki/almalinux)
+   - [Arch Linux](https://github.com/yuros-hacklabs/hellbounds/wiki/ArchLinux)
+   - [Alma Linux](https://github.com/yuros-hacklabs/hellbounds/wiki/AlmaLinux)
+   - [Alpine Linux](https://github.com/yuros-hackinglab/hellbounds/wiki/AlpineLinux)
+   - [Debian](https://github.com/yuros-hackinglab/hellbounds/wiki/Debian)
+   - [Ubuntu](https://github.com/yuros-hackinglab/hellbounds/wiki/Ubuntu)
 - [About Us](/about)
