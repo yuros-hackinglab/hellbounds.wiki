@@ -6,6 +6,10 @@ MPC (Music Player Client) is a lightweight command-line client used to control M
 On Ubuntu, MPD and MPC can be installed directly from the official repositories, ensuring compatibility, security updates, and long-term maintainability. This section covers installation, configuration, and Service Management Guide.
 
 ## Instalation
+```
+sudo apt update && sudo apt install mpd pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
+```
+
 ### Configuration File Locations
 Depending on your distribution and setup type (System-wide vs User-mode), the configuration file `mpd.conf` is typically located at:
 
