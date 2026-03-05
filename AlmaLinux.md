@@ -8,8 +8,6 @@ On Alma, MPD and MPC can be installed directly from the official repositories, e
 
 ## Pra-Installation
 
-### Alma
-
 ```
 sudo dnf config-manager --set-enabled crd
 ```
