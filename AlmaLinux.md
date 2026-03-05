@@ -1,4 +1,4 @@
-# Introduction – Arch
+# Introduction – Alma
 MPD (Music Player Daemon) operates on Alma as a background audio server that manages music playback, playlists, libraries, and audio outputs. It follows a client-server architecture, allowing multiple clients to control a single music daemon instance.
 
 MPC (Music Player Client) is a lightweight command-line client used to control MPD. It enables users to manage playback, update libraries, create playlists, and configure outputs directly from the terminal.
